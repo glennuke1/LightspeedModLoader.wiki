@@ -10,3 +10,6 @@ Welcome to the LightspeedModLoader wiki!
 
 * [Developing your mod](https://github.com/glennuke1/LightspeedModLoader/wiki/Developing-your-mod)
 
+# LML API
+
+LML API structure
