@@ -2,4 +2,4 @@ Welcome to the LightspeedModLoader wiki!
 
 # For users
 
-Installing mods
+[Installing mods](https://github.com/glennuke1/LightspeedModLoader/wiki/Installing-mods)
