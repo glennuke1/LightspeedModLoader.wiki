@@ -1,0 +1,1 @@
+Add the mod files (usually the dll and sometimes assets folder) to your mods folder
