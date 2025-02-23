@@ -6,3 +6,5 @@ Welcome to the LightspeedModLoader wiki!
 
 # For mod developers
 
+* [Creating a mod project](https://github.com/glennuke1/LightspeedModLoader/wiki/Creating-a-mod-project)
+
