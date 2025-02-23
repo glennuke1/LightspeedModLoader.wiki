@@ -9,3 +9,19 @@ You can call methods from MSCLoader.dll and most, if not all will work virtually
 LML implements classes and methods too, such as **LoadAssets** and **MakePickable()**
 
 The [MSCLoader mod development documentation](https://github.com/piotrulos/MSCModLoader/wiki#for-modders) will apply to developing LML mods too (apart from creating the mod project and installing mscloader)
+
+# Example code using
+
+```
+public override void ModSetup()
+{
+    SetupFunction(Setup.OnLoad, Mod_OnLoad);
+}
+
+private void Mod_OnLoad()
+{
+    //These both will do the exact same thing as ModConsole is modified to call LML_Debug methods
+    ModConsole.Log("Hello World!");
+    LML_Debug.Log("Hello World!");
+}
+```
