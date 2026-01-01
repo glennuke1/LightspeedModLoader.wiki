@@ -10,6 +10,8 @@ Welcome to the LightspeedModLoader wiki!
 
 * [Developing your mod](https://github.com/glennuke1/LightspeedModLoader/wiki/Developing-your-mod)
 
+* [Global Playmaker Variables](https://github.com/glennuke1/LightspeedModLoader/wiki/Global-Playmaker-Variables)
+
 # LML API
 
 LML API structure
