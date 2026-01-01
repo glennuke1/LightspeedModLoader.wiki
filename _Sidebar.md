@@ -12,6 +12,4 @@
 
 # LML API
 
-LML API structure
-
 * [LML API](https://github.com/glennuke1/LightspeedModLoader/wiki/LML-API)
