@@ -1,7 +1,17 @@
+# For users
+
+* [Installing mods](https://github.com/glennuke1/LightspeedModLoader/wiki/Installing-mods)
+
 # For mod developers
 
-> [Creating a mod project](https://github.com/glennuke1/LightspeedModLoader/wiki/Creating-a-mod-project)
+* [Creating a mod project](https://github.com/glennuke1/LightspeedModLoader/wiki/Creating-a-mod-project)
 
-> [Developing your mod](https://github.com/glennuke1/LightspeedModLoader/wiki/Developing-your-mod)
+* [Developing your mod](https://github.com/glennuke1/LightspeedModLoader/wiki/Developing-your-mod)
 
-> [Global Playmaker Variables](https://github.com/glennuke1/LightspeedModLoader/wiki/Global-Playmaker-Variables)
+* [Global Playmaker Variables](https://github.com/glennuke1/LightspeedModLoader/wiki/Global-Playmaker-Variables)
+
+# LML API
+
+LML API structure
+
+* [LML API](https://github.com/glennuke1/LightspeedModLoader/wiki/LML-API)
