@@ -1,4 +1,4 @@
-* [Home](https://github.com/glennuke1/LightspeedModLoader/wiki)
+# [Home](https://github.com/glennuke1/LightspeedModLoader/wiki)
 
 # For users
 
