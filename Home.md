@@ -12,6 +12,8 @@ Welcome to the LightspeedModLoader wiki!
 
 * [Global Playmaker Variables](https://github.com/glennuke1/LightspeedModLoader/wiki/Global-Playmaker-Variables)
 
+* [Custom Mod Settings](https://github.com/glennuke1/LightspeedModLoader/wiki/Mod-Settings)
+
 # LML API
 
 LML API structure
